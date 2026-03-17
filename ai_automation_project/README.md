@@ -77,6 +77,8 @@ The report includes:
 - average order value
 - AI-style operational insights
 
+<img width="1613" height="689" alt="image" src="https://github.com/user-attachments/assets/d847c278-f724-4ff8-bf54-ced5fc35a767" />
+
 ## What this project demonstrates
 
 - data cleaning automation
@@ -84,21 +86,9 @@ The report includes:
 - AI-style summarization without external API dependence
 - practical operational workflow design
 
-## Suggested CV description
-
-**AI Workflow Automation Project**  
-Built an automated data processing pipeline to clean, transform, and analyze order data. Implemented rule-based AI-style summarization to generate human-readable operational insights and automated report generation to reduce manual reporting effort.
-
 ## Future improvements
 
 - add email delivery of reports
 - add a dashboard interface
 - schedule automatic execution with cron or Airflow
 - replace rule-based summaries with LLM-based summaries via API
-
-## GitHub tips before publishing
-
-- rename the repository to something clean like `ai-order-processing-automation`
-- add screenshots of the generated report
-- include a short demo GIF if possible
-- update this README with your own GitHub profile and final results
