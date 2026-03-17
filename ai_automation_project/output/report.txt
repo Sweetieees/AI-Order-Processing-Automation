@@ -1,0 +1,31 @@
+DATA SUMMARY
+Total Revenue: 333.75
+Total Orders: 9
+Top Product: Item A (6 units)
+Average Order Value: 37.08
+
+
+AI-GENERATED BUSINESS SUMMARY
+-----------------------------
+The dataset contains 9 completed orders and generated a total revenue of 333.75.
+Revenue was moderate, suggesting room for growth.
+
+The highest-demand product was product
+Item A    6.0
+Item D    3.0
+Item B    2.0
+Item C    2.0
+Item E    1.0
+Name: quantity, dtype: float64, with 6 units sold.
+This suggests that product
+Item A    6.0
+Item D    3.0
+Item B    2.0
+Item C    2.0
+Item E    1.0
+Name: quantity, dtype: float64 should be prioritized in stock monitoring and operational planning.
+
+The average order value was 37.08.
+Most orders were low to medium in value.
+
+Overall, the results highlight the importance of automated reporting for quickly identifying sales trends, high-performing products, and operational priorities.
